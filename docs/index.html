@@ -689,7 +689,7 @@ async function pull(name){
  let rsp=await fetch('data/'+name+'.bin'),parts=[]
  if(!rsp.ok)throw Error('The data did not arrive ('+rsp.status+')')
  for(let r=rsp.body.getReader(),c;!(c=await r.read()).done;){parts.push(c.value);got+=c.value.length
- if(busy&&want>1e6)warn('Opening '+titles[mode]+'… '+Math.floor(got/1e6)+' of '+Math.ceil(want/1e6)+' MB')}
+ if(busy&&want>1e6)warn('Opening '+titles[mode]+'… '+Math.floor(got/1e6)+' of '+Math.round(want/1e6)+' MB')}
  packs.set(name,new Blob(parts))}
  return packs.get(name)
 }
