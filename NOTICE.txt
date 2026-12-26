@@ -1,0 +1,7 @@
+Text and pictures: CC BY 4.0, credit "NaNoBotCo".
+Code: MIT.
+
+Data, in docs/data/, under its sources' licences:
+- Dictionary: Open English WordNet, CC BY 4.0, derived from Princeton WordNet, WordNet License. Both are in LICENSE-WORDNET.txt. Changed here: reduced to numeric vectors, with the definitions as published. https://github.com/globalwordnet/english-wordnet
+- Wikipedia: titles and links from the Wikispeedia graph, Robert West, Joelle Pineau, Doina Precup and Jure Leskovec, from articles by Wikipedia contributors. https://snap.stanford.edu/data/wikispeedia.html
+- Places: Natural Earth, public domain. https://github.com/nvkelso/natural-earth-vector
