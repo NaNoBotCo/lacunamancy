@@ -35,7 +35,7 @@ SWAPS = [
      " let rsp=await fetch('data/'+name+'.bin'),parts=[]\n"
      " if(!rsp.ok)throw Error('The data did not arrive ('+rsp.status+')')\n"
      " for(let r=rsp.body.getReader(),c;!(c=await r.read()).done;){parts.push(c.value);got+=c.value.length\n"
-     " if(busy&&want>1e6)warn('Opening '+titles[mode]+'… '+Math.floor(got/1e6)+' of '+Math.ceil(want/1e6)+' MB')}\n"
+     " if(busy&&want>1e6)warn('Opening '+titles[mode]+'… '+Math.floor(got/1e6)+' of '+Math.round(want/1e6)+' MB')}\n"
      " packs.set(name,new Blob(parts))}\n"
      " return packs.get(name)\n"
      "}\n"
