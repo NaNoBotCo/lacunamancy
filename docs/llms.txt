@@ -1,0 +1,20 @@
+# Lacunamancy · Atlas II · ลาคูนาแมนซี
+
+Divination by the gaps, and a computer science toy. A lacuna is a gap. Put three or more names in; each is a point in a space of many dimensions, and the page reads the shape they make.
+
+- Dictionary: 157,731 words and phrases from Open English WordNet, 224 dimensions. Pick one meaning of a word, blend them all, or roll for one.
+- Wikipedia: 4,592 article titles placed by the links between them, 128 dimensions, with the shortest path from title to title.
+- Places: populated places from Natural Earth on a globe.
+- Import: your own CSV or TSV of vectors or coordinates, up to 200,000 rows.
+- Three names: the circle through them, the triangle, the outer layers, the widest gaps, and which entry is nearest at each point.
+- Four or more names: edges, center, balance, reverse.
+- Save reading: the numbers as JSON.
+
+Opening the dictionary downloads 34 MB. Wikipedia is 2.4 MB, Places under 0.1 MB.
+
+Data: Open English WordNet (CC BY 4.0), derived from Princeton WordNet (WordNet License); Wikispeedia link graph, Robert West, Joelle Pineau, Doina Precup and Jure Leskovec, from Wikipedia contributors' articles; Natural Earth (public domain).
+
+Page: https://nanobotco.github.io/lacunamancy/
+Repo: https://github.com/NaNoBotCo/lacunamancy
+
+Text CC BY 4.0, code MIT. The data has its sources' own licences, printed in the page under Data, methods & credits.
